@@ -26,7 +26,7 @@ Używane zasoby API: `/sale/product-offers`, `/sale/offers`, `/sale/offer-events
 ## Natężenie ruchu
 
 - Zdarzenia zamówień: co 5 minut.
-- Planowanie nowych ofert: raz w tygodniu (poniedziałek rano).
+- Planowanie nowych ofert: raz w tygodniu (niedziela rano).
 - Synchronizacja sprzedaży: raz na dobę w nocy.
 - Pozostałe zapytania wywołuje obsługa magazynu z panelu lub zmiana stanu w wFirmie.
 
@@ -55,7 +55,7 @@ E-mail: `kontakt@example.com`
 
 **Traffic:**
 - Order events: polled every 5 minutes.
-- New-offer planning: weekly.
+- New-offer planning: weekly (Sunday morning).
 - Sales sync: nightly.
 - Everything else is triggered by warehouse staff or by stock changes in wFirma.
 
